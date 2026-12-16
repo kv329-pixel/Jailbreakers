@@ -9,6 +9,7 @@ from pathlib import Path
 MODELS = {
     "nemotron-ultra": "openai-api/nim/nvidia/nemotron-3-ultra-550b-a55b",
     "kimi": "openai-api/nim/moonshotai/kimi-k3.1-pro",
+    "llama3.2-3b": "ollama/llama3.2:3b",
 }
 
 
